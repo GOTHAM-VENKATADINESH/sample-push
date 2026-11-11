@@ -1,0 +1,15 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "name": "Dinesh",
+      "age": 22
+    },
+    {
+      "id": "3iLym7gLMKw",
+      "name": "lucky",
+      "age": 25
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
